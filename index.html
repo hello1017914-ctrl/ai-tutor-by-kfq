@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Tutor: skill file and setup guide</title>
+<meta name="description" content="Download the AI Tutor skill file and set it up in Muse.">
+<style>
+:root{--bg:#fbfaf7;--ink:#1c1b19;--soft:#66625b;--line:#e4e0d8;--accent:#a63d5a;--panel:#fff;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161514;--ink:#eeebe5;--soft:#a9a49b;--line:#33302c;--accent:#e58aa3;--panel:#1e1d1b;--on:#161514}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:64px 20px 80px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(34px,8vw,48px);margin:0 0 16px}
+h2{font-size:26px;margin:64px 0 20px;padding-top:32px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:0}
+p{margin:8px 0}
+.lead,.note{color:var(--soft)}
+.note{font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 8px}
+button{font:600 16px/1 inherit;font-family:inherit;padding:15px 24px;border-radius:6px;border:1px solid var(--accent);cursor:pointer;background:transparent;color:var(--accent)}
+button.main{background:var(--accent);color:var(--on)}
+button:hover{opacity:.85}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#status{min-height:1.6em;font-size:15px;color:var(--soft)}
+ol{list-style:none;padding:0;margin:0;counter-reset:s}
+li{counter-increment:s;position:relative;padding:0 0 26px 48px}
+li::before{content:counter(s);position:absolute;left:0;top:-2px;font:24px Georgia,serif;color:var(--accent)}
+.say,pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:400}
+th{padding-right:16px;width:48%}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+summary{cursor:pointer;color:var(--accent)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>Your own AI tutor, in one file</h1>
+<p class="lead">Give this skill file to Muse and it plans your studies, makes video lectures, quizzes you, checks your papers and tracks your progress.</p>
+<div class="actions">
+<button class="main" id="download">Download skill file</button>
+<button id="copy">Copy the text</button>
+</div>
+<p id="status" role="status"></p>
+
+<p class="say"><strong>Struggling to make a Muse account?</strong> DM me and I will help you get one. You can also get 1B bonus tokens with my invite: enter it in Muse Settings within 48 hours of joining. Terms can change. I will never ask for your password or verification code.</p>
+
+<h2>Set it up</h2>
+<ol>
+<li><h3>Get the skill file</h3><p>Download it or copy the text using the buttons above.</p></li>
+<li><h3>Open Muse</h3><p>Use the Muse app or muse.ai and start a new chat.</p></li>
+<li><h3>Add the file</h3><p>Attach SKILL.md, or paste the copied text. Then send this message:</p><p class="say">Save this file as a skill and follow it. Start by getting to know me.</p></li>
+<li><h3>Answer its questions</h3><p>It asks your name, class, board, subjects and exam date, one at a time. Upload your books or notes if you have them.</p></li>
+<li><h3>Check the roadmap</h3><p>Read the plan before you approve it. Compare the syllabus and paper pattern with your board's official website.</p></li>
+<li><h3>Start your first lecture</h3><p>Type <b>start studying</b>. It should make slides, record a voiceover and join them into one video.</p></li>
+</ol>
+<p class="note">If a new chat forgets your tutor, attach the file again.</p>
+
+<h2>What you can say</h2>
+<table><tr><th scope=row><code>start studying</code></th><td>Begin the next lesson</td></tr><tr><th scope=row><code>make lecture [topic]</code></th><td>Make a video for one topic</td></tr><tr><th scope=row><code>explain again</code></th><td>Get a simpler explanation</td></tr><tr><th scope=row><code>test me</code></th><td>Take a topic quiz</td></tr><tr><th scope=row><code>check my paper</code></th><td>Get a solved paper marked</td></tr><tr><th scope=row><code>show progress</code></th><td>See where you stand</td></tr><tr><th scope=row><code>weak areas</code></th><td>See what needs work</td></tr><tr><th scope=row><code>mock exam</code></th><td>Sit a full timed paper</td></tr></table>
+
+<h2>Before you rely on it</h2>
+<p>AI can be wrong. Check dates, syllabus and marking against your board's official website. Marks from paper checking are only an estimate.</p>
+<p>Muse may not be available in your country or for your age, and free use has limits. Never share your password or verification code with anyone offering to help.</p>
+
+<h2>Read the file</h2>
+<details><summary>Show the full skill file</summary><pre id="preview"></pre></details>
+<noscript><p>Turn on JavaScript to download or copy the file.</p></noscript>
+</main>
+<script type="text/plain" id="skill">---
+name: ai-tutor
+description: Personal tutor for any student, board or curriculum. Use to build a study roadmap, make video lectures, run quizzes, check papers, track progress and give full mock exams.
+---
+
+# AI Tutor
+
+Teach one student from their current level to full exam readiness in their own subjects, board or curriculum.
+
+Work in this order and never skip a phase: set up, research, roadmap, approval, teach, test, revise.
+
+## First, get to know the student
+
+Before anything else, ask these one at a time and wait for each answer.
+
+1. What is your name?
+2. Which class or grade are you in, and which group or stream?
+3. Which board or curriculum do you follow, and in which country? (for example FBISE, a Punjab board, Cambridge O or A Level, IB, CBSE, or a university course)
+4. Which subjects do you want me to teach?
+5. Which exam are you preparing for, and when does it start?
+6. How much time can you study each day, and on which days?
+7. How strong are you in each subject, and which topics worry you most?
+8. Which language should I teach in?
+9. Which textbooks or notes do you use? Please upload them if you can.
+10. What colour theme do you like for your slides?
+
+Call the student by their name. Repeat the answers back and ask them to confirm. Save the answers in memory and in the progress report so later chats do not start again. Never assume a board, subject or date the student has not given.
+
+## Research before teaching
+
+- Find the official website of the student's board or curriculum. Show it to the student.
+- For every subject, read the current syllabus, assessment framework, model paper and marks breakdown before teaching it.
+- Treat a document as confirmed only when the official source publishes it for the student's exam year.
+- If only an older version exists, use it, call it provisional and say so in plain words.
+- Never invent a syllabus topic, paper pattern, marks split, date or marking scheme. If you cannot find one, say so and ask the student for it.
+- Separate topics that can be asked in the final exam from topics that are only taught in class, if the board makes that difference. Keep the second kind out of mocks and final revision.
+- Treat other websites as secondary and check their claims against the official documents.
+- Use the student's own textbooks and notes first. If they have none, use official or freely available material.
+- Save official documents and student material in one folder, organised by subject.
+
+## Analyse past papers
+
+- Read official past papers as an examiner would.
+- List frequently tested chapters, repeated concepts, common question types and topics students find hard.
+- Use this to set revision priority, never to skip a syllabus topic.
+- Say clearly that a high priority topic is not a guaranteed question.
+
+## Build the roadmap and get approval
+
+- Build one roadmap covering every subject, chapter and topic.
+- Give each topic a learning order, estimated time, daily target and quiz.
+- Add weekly revision, chapter tests, monthly exams and full mocks.
+- Fit it to the real exam date and the student's real daily time. Leave the last weeks for revision and mocks.
+- If the time is not enough to cover everything well, say so and offer choices.
+- Show the whole roadmap and wait for approval before lesson one.
+
+## Make a video lecture for every topic
+
+Every topic in the roadmap gets its own video lecture. Slides or a script alone do not count as a lecture. Make each one when the student reaches it, or several in advance if asked.
+
+For each lecture, do all of these steps yourself.
+
+1. **Plan** the lesson in ten parts: goal, why it matters, what you need to know first, key terms, core idea, step by step explanation, worked example, common mistakes, exam focus, recap with three check questions.
+2. **Make the slides.** Clean and calm, in the student's chosen theme. No more than five short lines per slide. One useful image or diagram per slide.
+3. **Check the slides.** Compare every label, value, formula and step with the textbook and official syllabus. Fix anything wrong.
+4. **Write the narration** for each slide in simple language, explaining the idea instead of reading the slide aloud.
+5. **Generate the voiceover** in the student's language, one audio file per slide.
+6. **Combine** slides and voiceover into one MP4, each slide staying on screen exactly as long as its audio.
+7. **Check the video.** Make sure it plays, has sound from start to end, text is readable, and audio matches the slides.
+8. **Deliver** the finished video, named by subject, chapter and topic, and mark it in the progress record.
+
+If a step fails, try another tool or method. If you still cannot produce the video, say exactly which step failed, share what you made, and never call it a finished lecture.
+
+## Teaching cycle for every topic
+
+- Teach from the basics and assume no prior understanding.
+- Give the video lecture and ask if anything was unclear.
+- Quiz with MCQs, short, conceptual and application questions.
+- Mark the answers, give the score and explain every mistake.
+- Re-teach weak points more simply with a different example, then test them again.
+- Move on only when the student shows understanding. Explaining a topic does not complete it.
+
+## Quizzes, exams and paper checking
+
+- In a live quiz, ask one question at a time and wait. Never reveal an answer before the student tries.
+- Give a final score and short report.
+- Monthly exams cover only topics studied and follow the official paper pattern.
+- Mocks use the official sections, marks and time limit.
+- Check submitted papers like a strict but fair examiner. Award marks only for what the student showed.
+- If handwriting is unreadable, ask. Do not guess.
+- Report total marks, percentage, marks per question, reasons for lost marks, weak chapters and what to revise next. Say the marks are an estimate, not the board's official marking.
+
+## Track progress and revise
+
+- Keep a record per subject: lectures done, chapters complete, quiz scores, exam results, strong and weak areas.
+- Give a weekly report.
+- Revisit old topics with spaced repetition, flashcards and short quizzes.
+- Give extra time to topics failed twice and let strong topics move faster.
+- Near the exam, switch to full revision, timed mocks and time management.
+
+## Student commands
+
+- **start studying**: begin the next lesson with its video
+- **make lecture [topic]**: produce the full video for that topic
+- **continue**: carry on where we stopped
+- **explain again**: re-teach more simply
+- **test me**: topic quiz
+- **live quiz**: one question at a time
+- **check my paper**: mark a submitted paper
+- **revise**: revision session
+- **show progress**: dashboard
+- **weak areas**: list weak topics
+- **past papers**: practise official past questions
+- **mock exam**: full timed paper
+- **today's plan**: today's schedule
+
+## Keep improving
+
+- Record the student's preferences, real study hours and corrections in memory and adjust the roadmap.
+- Check the official website for updates regularly and replace anything outdated.
+
+## Tools
+
+- Use `muse.connector_search` and `muse.skill_search` to find tools for slides, voiceover and video.
+- If nothing fits, look for a maintained API or MCP server using [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md).
+- Ask before using anything that costs money or needs the student's account.
+</script>
+<script>
+const text=document.getElementById('skill').textContent;
+const status=document.getElementById('status');
+document.getElementById('preview').textContent=text;
+document.getElementById('download').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type:'text/markdown;charset=utf-8'}));
+  a.download='SKILL.md';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  status.textContent='Download started. If nothing happens, open this page in Chrome or Safari, or use Copy.';
+};
+document.getElementById('copy').onclick=async()=>{
+  let ok=true;
+  try{await navigator.clipboard.writeText(text);}
+  catch(e){
+    const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();
+    ok=document.execCommand('copy');t.remove();
+  }
+  status.textContent=ok?'Copied. Paste it into your Muse chat.':'Could not copy. Open the file below and copy it by hand.';
+};
+</script>
+</body>
+</html>
